@@ -37,3 +37,7 @@ npm run demo     # modo demonstração, sem banco
 ## Sugestões e melhorias
 
 Abra uma *issue* ou envie um *pull request*. Toda ajuda é bem-vinda.
+
+## Equipe
+
+Leandro Vital Pinho, João Victor de Sousa Pinho, Douglas Souza Andrade e Pedro Levi Pereira da Silva.
