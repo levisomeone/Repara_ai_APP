@@ -1,0 +1,61 @@
+name: repara_ai
+description: "Repara aí! – O quebra-galho digital de Acopiara. Versão Flutter (celular) do projeto feito no Figma Make."
+publish_to: "none"
+version: 1.0.0+1
+
+environment:
+  sdk: ">=3.5.0 <4.0.0"
+  flutter: ">=3.24.0"
+
+dependencies:
+  flutter:
+    sdk: flutter
+  flutter_localizations:
+    sdk: flutter
+  # Desenha os ícones e o logo (os mesmos SVG do Make).
+  flutter_svg: ^2.0.10
+  # Abre o WhatsApp (wa.me) com a mensagem pronta.
+  url_launcher: ^6.3.0
+  # Guarda favoritos, contas e perfis no próprio celular.
+  shared_preferences: ^2.3.0
+  # "Usar minha localização atual" (GPS).
+  geolocator: ^13.0.1
+  # "Escolher foto" / "Alterar foto" do perfil do prestador.
+  image_picker: ^1.1.2
+  path_provider: ^2.1.4
+  # Senha guardada como hash, nunca em texto puro.
+  crypto: ^3.0.5
+  supabase_flutter: ^2.18.5
+  supabase: ^2.16.6
+  http: ^1.7.0
+  maplibre_gl: ^0.28.1
+  pointer_interceptor: ^0.10.1+3
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^5.0.0
+  flutter_driver:
+    sdk: flutter
+  geolocator_platform_interface: ^4.5.0
+  plugin_platform_interface: ^2.1.8
+
+flutter:
+  uses-material-design: true
+
+  assets:
+    - assets/images/
+
+  fonts:
+    - family: Inter
+      fonts:
+        - asset: assets/fonts/Inter-Regular.ttf
+          weight: 400
+        - asset: assets/fonts/Inter-Medium.ttf
+          weight: 500
+        - asset: assets/fonts/Inter-SemiBold.ttf
+          weight: 600
+        - asset: assets/fonts/Inter-Bold.ttf
+          weight: 700
+        - asset: assets/fonts/Inter-ExtraBold.ttf
+          weight: 800

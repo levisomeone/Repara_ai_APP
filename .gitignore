@@ -1,0 +1,25 @@
+# Dependências e builds
+node_modules/
+dist/
+build/
+.dart_tool/
+.gradle/
+
+# Chaves e configuração local (só a chave publicável do Supabase, mesmo assim fica fora)
+config.json
+.env
+.env.*
+!.env.demo
+!.env.example
+local.properties
+*.jks
+*.keystore
+key.properties
+
+# Editor e sistema
+.idea/
+*.iml
+.vscode/
+.DS_Store
+*.log
+tsconfig.tsbuildinfo

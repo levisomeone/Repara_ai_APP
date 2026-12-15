@@ -1,0 +1,12 @@
+{
+  "name": "repara-ai-banco",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "test:db": "node tests/regras.test.mjs",
+    "db:instalacao": "node gerar_instalacao.mjs"
+  },
+  "devDependencies": {
+    "@electric-sql/pglite": "^0.6.2"
+  }
+}

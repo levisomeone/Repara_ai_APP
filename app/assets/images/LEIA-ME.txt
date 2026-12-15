@@ -1,0 +1,5 @@
+Coloque aqui o arquivo "profissionais.png" (as fotos dos profissionais de exemplo).
+
+No Figma Make ele fica em: public/images/profissionais.png
+O download do código trouxe só um "atalho" (Git LFS) desse arquivo, sem a imagem.
+Enquanto a imagem não estiver aqui, o app mostra as iniciais de cada profissional.
